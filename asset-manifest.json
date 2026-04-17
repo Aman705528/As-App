@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Aman705528/As-App.git/static/css/main.15627dfb.css",
+    "main.js": "/Aman705528/As-App.git/static/js/main.f1ca49cc.js",
+    "index.html": "/Aman705528/As-App.git/index.html",
+    "main.15627dfb.css.map": "/Aman705528/As-App.git/static/css/main.15627dfb.css.map",
+    "main.f1ca49cc.js.map": "/Aman705528/As-App.git/static/js/main.f1ca49cc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.15627dfb.css",
+    "static/js/main.f1ca49cc.js"
+  ]
+}
